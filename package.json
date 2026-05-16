@@ -1,0 +1,12 @@
+{
+  "name": "legacy-angularjs-verizon-booking",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Legacy AngularJS app to book an iPhone (demo, non-affiliated).",
+  "scripts": {
+    "start": "http-server ./test-ss -p 8080 -c-1 --cors"
+  },
+  "devDependencies": {
+    "http-server": "14.1.1"
+  }
+}
